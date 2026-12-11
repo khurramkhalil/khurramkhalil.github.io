@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://khurramkhalil.github.io/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <image:image>
       <image:loc>https://khurramkhalil.github.io/assets/khurram-khalil.webp</image:loc>
       <image:title>Khurram Khalil</image:title>
@@ -14,11 +14,11 @@
   </url>
   <url>
     <loc>https://khurramkhalil.github.io/predictive-geometry.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://khurramkhalil.github.io/genai-optimization.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://khurramkhalil.github.io/ai-hardware-security.html</loc>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://khurramkhalil.github.io/publications.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://khurramkhalil.github.io/projects.html</loc>
@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://khurramkhalil.github.io/updates.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://khurramkhalil.github.io/blog/</loc>
@@ -50,6 +50,6 @@
   </url>
   <url>
     <loc>https://khurramkhalil.github.io/cv.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
 </urlset>
